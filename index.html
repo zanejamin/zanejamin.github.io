@@ -74,7 +74,7 @@
   .nav-logo::after { content: "\2588"; margin-left: 2px; animation: blink 1.1s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }
   .nav-links a {
-    color: var(--muted); margin-left: 1.4rem; font-size: 0.95rem;
+    color: var(--muted); margin-left: 0.9rem; font-size: 0.95rem;
     display: inline-flex; align-items: center;
   }
   .nav-links a::before {
@@ -359,7 +359,7 @@
 
   footer { border-top: 1px solid var(--border); padding: 1.5rem 0; text-align: center; color: var(--muted); font-size: 0.85rem; font-family: var(--mono); }
 
-  @media (max-width: 700px) {
+  @media (max-width: 980px) {
     .nav-inner { flex-wrap: wrap; }
     .nav-burger { display: flex; }
     .nav-links {
@@ -368,7 +368,7 @@
       max-height: 0; opacity: 0;
       transition: max-height 0.3s ease, opacity 0.25s ease, margin-top 0.3s ease;
     }
-    .nav-links.open { max-height: 24rem; opacity: 1; margin-top: 0.75rem; }
+    .nav-links.open { max-height: 34rem; opacity: 1; margin-top: 0.75rem; }
     .nav-links a {
       margin-left: 0; width: 100%; padding: 0.75rem 0.15rem;
       font-size: 0.95rem; border-top: 1px solid var(--border);
@@ -401,6 +401,8 @@
     <button class="nav-burger" id="nav-burger" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">&#9776;</button>
     <div class="nav-links" id="nav-links">
       <a href="#projects">Projects</a>
+      <a href="bible-clasp/">Bible Clasp</a>
+      <a href="space-invaders/index.html">Space Invaders</a>
       <a href="#business">Web Foundry</a>
       <a href="#ncl">NCL</a>
       <a href="#skills">Skills</a>
