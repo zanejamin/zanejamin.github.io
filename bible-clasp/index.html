@@ -244,16 +244,16 @@
       An Android app that puts a verse between you and the apps you lose hours to. You choose what to lock,
       and reading scripture is what buys the time back.
     </p>
-    <div class="status">In development - debug builds running on two devices</div>
+    <div class="status">Live on Google Play - iOS version coming soon</div>
     <div class="tags">
       <span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Material 3</span>
       <span class="tag">Firestore</span><span class="tag">Device Admin</span><span class="tag">75 unit tests</span>
     </div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#support">Donate</a>
-      <a class="btn btn-primary" href="#beta">Download for Android</a>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.zanejamin.bibleclasp" target="_blank" rel="noopener noreferrer">Download for Android</a>
       <button class="btn btn-ghost" type="button" disabled aria-disabled="true">Download for Apple <small>coming soon</small></button>
-      <a class="btn btn-outline" href="#beta">Join the beta</a>
+      <a class="btn btn-outline" href="#beta">Get notified for iOS</a>
       <a class="btn btn-outline" href="#report">Report a bug</a>
     </div>
   </header>
@@ -494,19 +494,17 @@
   <section>
     <h2>Where it stands</h2>
     <p>
-      Debug builds run on two devices with accountability pairing working end to end. What is left is
-      the polish that decides whether people keep it installed: walking the reading screen properly,
-      finishing the onboarding for the Usage Access permission, and a Play Store compliance pass before
-      any submission.
+      Bible Clasp is published on Google Play for Android, with accountability pairing working end to end.
+      An Apple version is coming soon.
     </p>
   </section>
 
   <section id="beta">
-    <h2>Join the closed beta</h2>
+    <h2>Get Bible Clasp</h2>
     <p>
-      The Android build is being tested on a small number of devices before it goes any wider. If you want
-      to be one of them, leave your email and I will send you the install instructions when the next round
-      opens.
+      Bible Clasp is available now on <a href="https://play.google.com/store/apps/details?id=com.zanejamin.bibleclasp" target="_blank" rel="noopener noreferrer">Google Play</a>.
+      The Apple version is coming soon. If you want to hear when it reaches the App Store, leave your email
+      and I will let you know.
     </p>
     <form class="beta" id="beta-form" action="https://formspree.io/f/mbgrqagd" method="POST">
       <div class="row">
@@ -515,8 +513,8 @@
           <input id="beta-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
         </div>
         <div>
-          <label for="beta-device">Phone and Android version</label>
-          <input id="beta-device" name="device" type="text" placeholder="Pixel 7, Android 14">
+          <label for="beta-device">Phone model (optional)</label>
+          <input id="beta-device" name="device" type="text" placeholder="iPhone 15">
         </div>
       </div>
       <div>
@@ -524,12 +522,12 @@
         <textarea id="beta-why" name="note" placeholder="What you would use it for, or what you have tried before."></textarea>
       </div>
       <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="_subject" value="Bible Clasp closed beta signup">
+      <input type="hidden" name="_subject" value="Bible Clasp iOS notify signup">
       <div style="margin-top:0.9rem">
-        <button class="btn btn-primary" type="submit" id="beta-send">Request an invite</button>
+        <button class="btn btn-primary" type="submit" id="beta-send">Notify me</button>
       </div>
       <p class="consent">
-        Your email is used only to send you beta invites and is never shared or added to any other list.
+        Your email is used only to tell you when the iOS version is out and is never shared or added to any other list.
         Ask me at any point and I will delete it.
       </p>
       <p class="formmsg" id="beta-msg" role="status" aria-live="polite"></p>
@@ -603,7 +601,7 @@
     }).then(function (r) {
       if (r.ok) {
         form.reset();
-        show("ok", "Thanks, you are on the list. I will email you when the next round of invites goes out.");
+        show("ok", "Thanks, you are on the list. I will email you when the iOS version is out.");
       } else {
         show("bad", "That did not send. You can email me directly instead and I will add you manually.");
       }
