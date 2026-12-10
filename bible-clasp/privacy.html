@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bible Clasp Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 40px 20px; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.8em; margin-bottom: 0; }
+  .updated { color: #666; font-size: 0.9em; margin-top: 4px; }
+  h2 { font-size: 1.25em; margin-top: 2em; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  h3 { font-size: 1.05em; margin-top: 1.4em; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for Bible Clasp</h1>
+<p class="updated">Last updated: December 9, 2026</p>
+
+<p>Bible Clasp ("the app") locks distracting apps until you read the Bible, and optionally lets you pair with an accountability partner. It is available for Android and iPhone. This policy explains what data the app handles, on your device and off it.</p>
+
+<h2>Who runs this app</h2>
+<p>Bible Clasp is made by an independent developer. Contact: <a href="mailto:zanejamin42@gmail.com">zanejamin42@gmail.com</a>.</p>
+
+<h2>Data that stays on your device</h2>
+<p>Most of the app's data never leaves your phone. This includes:</p>
+<ul>
+  <li>Your Bible reading progress, streaks, time bank and settings</li>
+  <li>The apps you have chosen to lock</li>
+  <li>Your PIN and security question, stored only as a one-way hash, so the PIN itself is never stored or sent anywhere</li>
+  <li>Theme, language and display preferences</li>
+</ul>
+<p>None of this is sent to us or to anyone else. Uninstalling the app deletes it.</p>
+
+<h3>On iPhone</h3>
+<p>The lock uses Apple's Screen Time (the Family Controls, Managed Settings and Device Activity frameworks). When you pick apps to lock, Apple gives the app private tokens instead of app names, so Bible Clasp cannot see which apps you picked, which apps you use or what you do in them. Screen Time tells the app only how many minutes of the picked apps have been used, so that time can come off your bank. All of this happens on your phone.</p>
+
+<h3>On Android</h3>
+<p>The app checks which app is in the foreground, in real time and only on your phone, so it can lock the apps you picked. This is never uploaded anywhere.</p>
+
+<h2>Data used for the optional Accountability Partner feature</h2>
+<p>If you choose to pair with an accountability partner, the app creates an anonymous account (through Firebase Authentication) with no name, email or other identity attached, just a random ID. The following is then stored in our cloud database (Firebase Firestore, run by Google) so it can sync between your phone and your partner's:</p>
+<ul>
+  <li>A 6-character pairing code linking your anonymous ID to your partner's</li>
+  <li>The display name you choose to show your partner, if you enter one</li>
+  <li>Event notices such as "protection was turned off" or "the locked apps changed", each with a time and a short label</li>
+  <li>One summary a day: how many verses you read and the total minutes spent in your locked apps, as two numbers</li>
+  <li>The time your phone last checked in, so your partner can be told if the app stops running</li>
+  <li>The rules your partner sets for you, and how much access you have given your partner</li>
+  <li>On Android only: the names of the apps you chose to lock and the daily limit for each (never your full list of installed or used apps). On iPhone the app does not know these names, so they are never sent.</li>
+</ul>
+<p>This data is visible only to the two people in a pairing, is never sold and is never used for advertising. Ending the pairing, which either side can do at any time, permanently deletes the pairing record and its event history from our database.</p>
+
+<h2>Permissions the app asks for, and why</h2>
+<h3>iPhone</h3>
+<ul>
+  <li><strong>Screen Time</strong>: to lock the apps you pick and count the minutes used in them</li>
+  <li><strong>Notifications</strong>: to warn you shortly before your banked time runs out</li>
+</ul>
+<h3>Android</h3>
+<ul>
+  <li><strong>Usage access</strong>: to notice when a locked app is opened, entirely on your phone</li>
+  <li><strong>Display over other apps</strong>: to show the lock screen over a locked app</li>
+  <li><strong>Device admin</strong>: to make the protection harder to switch off on impulse</li>
+  <li><strong>Foreground service and notifications</strong>: to keep protection running and show its status notification</li>
+  <li><strong>Run at startup</strong>: so protection comes back on after your phone restarts</li>
+</ul>
+
+<h2>Third parties</h2>
+<p>The app uses Google Firebase (Authentication and Firestore) only as cloud storage for the Accountability Partner feature described above. Bible text is downloaded from getBible (api.getbible.net); those requests contain only the translation and book being read. The app has no advertising, no analytics or tracking, and does not sell or share your data with data brokers or advertisers.</p>
+
+<h2>Children's privacy</h2>
+<p>Bible Clasp is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+<h2>Your choices</h2>
+<p>The Accountability Partner feature is optional. If you never set it up, nothing about you leaves your phone. If you have paired with a partner, you can unpair at any time in the app, which deletes the shared data described above. To ask for any remaining data to be deleted, email the address below.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted at this same address with a new "Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data: <a href="mailto:zanejamin42@gmail.com">zanejamin42@gmail.com</a>.</p>
+
+</body>
+</html>
