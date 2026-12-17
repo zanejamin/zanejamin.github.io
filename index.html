@@ -485,20 +485,22 @@
     </div>
 
     <div class="card feature">
-      <h3>Bible Clasp (Android App)</h3>
+      <h3>Bible Clasp (Android and iPhone App)</h3>
       <p>
-        A native Android app in Kotlin and Jetpack Compose that redirects doom-scrolling into scripture
+        An app for Android and iPhone that redirects doom-scrolling into scripture
         reading. You choose which apps to lock; opening one raises a verse instead. Reading verses earns
         minutes into a shared time bank that those apps then spend, and an optional accountability partner
-        is notified if protection is disabled or bypassed. The interesting engineering is in the
+        is notified if protection is disabled or bypassed. The iPhone version locks apps through Apple's Screen Time.
+        The Android version is native Kotlin and Jetpack Compose, and its interesting engineering is in the
         constraints: foreground detection polls UsageStatsManager rather than using an AccessibilityService,
         because Google restricts that API to genuine accessibility use and app-locking is a fast route to a
         Play Store rejection. That trade costs a one second worst-case detection window. Uninstall
         protection is a device admin registration, and the pure logic is split out from the Android
-        framework so it can be unit tested, currently 75 tests passing. Bible Clasp is now published on Google Play, with an iOS version coming soon.
+        framework so it can be unit tested, currently 75 tests passing. Bible Clasp is now available on Google Play and the App Store.
       </p>
       <div class="card-actions">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.zanejamin.bibleclasp" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+        <a class="btn btn-primary" href="https://apps.apple.com/us/app/bible-clasp/id6842806947" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
         <a class="btn btn-outline" href="bible-clasp/">Read the case study</a>
         <a class="btn btn-outline" href="https://github.com/zanejamin/bible-app-prototype" target="_blank" rel="noopener noreferrer">GitHub repo</a>
       </div>
@@ -508,7 +510,7 @@
         <a href="bible-clasp/bc-profile.png" data-lb><img src="bible-clasp/bc-profile.png" alt="The profile screen: reading stats, progress through the Bible, and translation picker"></a>
       </div>
       <p class="cap">Left to right: the home screen with the time bank, choosing how much to read and what it earns, and reading stats with the translation picker.</p>
-      <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Android</span><span class="tag">Firestore</span><span class="tag">Material 3</span><span class="tag">Unit tested</span></div>
+      <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Screen Time</span><span class="tag">Firestore</span><span class="tag">Material 3</span><span class="tag">Unit tested</span></div>
     </div>
 
   </div>

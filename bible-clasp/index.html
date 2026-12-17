@@ -7,8 +7,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Bible Clasp: a native Android app that puts scripture between you and the apps you doom-scroll. Kotlin, Jetpack Compose, Firestore.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://formspree.io; base-uri 'none'; form-action https://formspree.io">
+<meta name="description" content="Bible Clasp: an Android and iPhone app that puts scripture between you and the apps you doom-scroll.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,12 +76,6 @@
   .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.5rem; }
 
   .hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 0.5rem; }
-  .btn-ghost {
-    border: 1px solid var(--border); color: var(--muted); background: transparent;
-    cursor: not-allowed; opacity: 0.65;
-  }
-  .btn-ghost:hover { transform: none; border-color: var(--border); }
-  .btn-ghost small { display: block; font-size: 0.7rem; font-weight: 400; font-family: var(--mono); }
   .tag {
     font-family: var(--mono); font-size: 0.72rem; color: var(--accent-2);
     background: var(--surface-2); border: 1px solid var(--border);
@@ -164,22 +158,6 @@
   .btn-outline { border: 1px solid var(--border); color: var(--text); background: transparent; }
   .btn-outline:hover { border-color: var(--accent-2); }
 
-  .beta { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem; margin-top: 0.5rem; }
-  .beta .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-bottom: 0.8rem; }
-  .beta label { display: block; font-family: var(--mono); font-size: 0.72rem; color: var(--accent); margin-bottom: 0.3rem; }
-  .beta input, .beta textarea {
-    width: 100%; background: var(--bg); color: var(--text);
-    border: 1px solid var(--border); border-radius: 8px;
-    padding: 0.6rem 0.7rem; font-family: var(--sans); font-size: 0.9rem;
-  }
-  .beta textarea { resize: vertical; min-height: 70px; }
-  .beta input:focus, .beta textarea:focus { outline: none; border-color: var(--accent-2); box-shadow: 0 0 0 3px rgba(56,189,248,0.12); }
-  .beta .btn { padding: 0.6rem 1rem; font-size: 0.9rem; line-height: 1.25; border: 1px solid transparent; }
-  .beta .consent { font-size: 0.78rem; color: var(--muted); margin-top: 0.8rem; }
-  .beta .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-  .formmsg { margin-top: 0.9rem; font-size: 0.88rem; display: none; padding: 0.7rem 0.9rem; border-radius: 8px; }
-  .formmsg.ok { display: block; color: var(--accent); background: rgba(74,222,128,0.08); border: 1px solid rgba(74,222,128,0.35); }
-  .formmsg.bad { display: block; color: #ff9b9b; background: rgba(248,113,113,0.08); border: 1px solid rgba(248,113,113,0.35); }
 
   .donate { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.9rem; margin-top: 0.6rem; }
   .donate a {
@@ -238,13 +216,13 @@
 <div class="wrap">
 
   <header class="hero">
-    <p class="prompt">// android app - kotlin, jetpack compose</p>
+    <p class="prompt">// android and iphone app</p>
     <h1>Bible <span>Clasp</span></h1>
     <p class="lede">
-      An Android app that puts a verse between you and the apps you lose hours to. You choose what to lock,
+      An Android and iPhone app that puts a verse between you and the apps you lose hours to. You choose what to lock,
       and reading scripture is what buys the time back.
     </p>
-    <div class="status">Live on Google Play - iOS version coming soon</div>
+    <div class="status">Live on Google Play and the App Store</div>
     <div class="tags">
       <span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Material 3</span>
       <span class="tag">Firestore</span><span class="tag">Device Admin</span><span class="tag">75 unit tests</span>
@@ -252,8 +230,7 @@
     <div class="hero-actions">
       <a class="btn btn-primary" href="#support">Donate</a>
       <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.zanejamin.bibleclasp" target="_blank" rel="noopener noreferrer">Download for Android</a>
-      <button class="btn btn-ghost" type="button" disabled aria-disabled="true">Download for Apple <small>coming soon</small></button>
-      <a class="btn btn-outline" href="#beta">Get notified for iOS</a>
+      <a class="btn btn-primary" href="https://apps.apple.com/us/app/bible-clasp/id6842806947" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
       <a class="btn btn-outline" href="#report">Report a bug</a>
     </div>
   </header>
@@ -271,8 +248,8 @@
           <input id="bug-title" type="text" placeholder="Lock screen did not appear for Instagram">
         </div>
         <div>
-          <label for="bug-device">Device and Android version</label>
-          <input id="bug-device" type="text" placeholder="Pixel 7, Android 14">
+          <label for="bug-device">Device and OS version</label>
+          <input id="bug-device" type="text" placeholder="Pixel 7, Android 14 or iPhone 15, iOS 18">
         </div>
       </div>
       <div>
@@ -356,7 +333,7 @@
   </section>
 
   <section>
-    <h2>Decisions worth explaining</h2>
+    <h2>Decisions worth explaining (Android)</h2>
     <p>
       Most of the difficulty in this app was not the reading loop. It was working inside Android's
       permission model and Google's policies without building something that would be rejected or that
@@ -434,6 +411,20 @@
   </section>
 
   <section>
+    <h2>On iPhone</h2>
+    <div class="decision">
+      <h3>Locking apps without knowing which ones</h3>
+      <p>
+        The iPhone version is built on Apple's Screen Time frameworks: Family Controls, Managed Settings and
+        Device Activity. Apple hands the app private tokens instead of app names, so Bible Clasp cannot see
+        which apps you picked or what you do in them. It only learns how many minutes have been used, so that
+        time can come off your bank.
+      </p>
+      <span class="cost">Requires iOS 17 or later</span>
+    </div>
+  </section>
+
+  <section>
     <h2>Testing and structure</h2>
     <p>
       Android code is awkward to test when logic is tangled up with the framework, so the parts that matter
@@ -473,6 +464,15 @@
         </ul>
       </div>
       <div class="spec">
+        <h3>iphone</h3>
+        <ul>
+          <li>Family Controls</li>
+          <li>Managed Settings</li>
+          <li>Device Activity</li>
+          <li>iOS 17+</li>
+        </ul>
+      </div>
+      <div class="spec">
         <h3>backend</h3>
         <ul>
           <li>Cloud Firestore</li>
@@ -494,44 +494,17 @@
   <section>
     <h2>Where it stands</h2>
     <p>
-      Bible Clasp is published on Google Play for Android, with accountability pairing working end to end.
-      An Apple version is coming soon.
+      Bible Clasp is published on Google Play for Android and on the App Store for iPhone.
     </p>
   </section>
 
-  <section id="beta">
+  <section id="get">
     <h2>Get Bible Clasp</h2>
-    <p>
-      Bible Clasp is available now on <a href="https://play.google.com/store/apps/details?id=com.zanejamin.bibleclasp" target="_blank" rel="noopener noreferrer">Google Play</a>.
-      The Apple version is coming soon. If you want to hear when it reaches the App Store, leave your email
-      and I will let you know.
-    </p>
-    <form class="beta" id="beta-form" action="https://formspree.io/f/mbgrqagd" method="POST">
-      <div class="row">
-        <div>
-          <label for="beta-email">Email</label>
-          <input id="beta-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
-        </div>
-        <div>
-          <label for="beta-device">Phone model (optional)</label>
-          <input id="beta-device" name="device" type="text" placeholder="iPhone 15">
-        </div>
-      </div>
-      <div>
-        <label for="beta-why">Anything you want me to know (optional)</label>
-        <textarea id="beta-why" name="note" placeholder="What you would use it for, or what you have tried before."></textarea>
-      </div>
-      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="_subject" value="Bible Clasp iOS notify signup">
-      <div style="margin-top:0.9rem">
-        <button class="btn btn-primary" type="submit" id="beta-send">Notify me</button>
-      </div>
-      <p class="consent">
-        Your email is used only to tell you when the iOS version is out and is never shared or added to any other list.
-        Ask me at any point and I will delete it.
-      </p>
-      <p class="formmsg" id="beta-msg" role="status" aria-live="polite"></p>
-    </form>
+    <p>Bible Clasp is free and available now for Android and iPhone.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.zanejamin.bibleclasp" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+      <a class="btn btn-primary" href="https://apps.apple.com/us/app/bible-clasp/id6842806947" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+    </div>
   </section>
 
   <section id="support">
@@ -582,38 +555,6 @@
 </div>
 
 <footer>Benjamin Ellis &middot; 2026</footer>
-<script>
-(function () {
-  var form = document.getElementById("beta-form");
-  if (!form) return;
-  var msg = document.getElementById("beta-msg");
-  var btn = document.getElementById("beta-send");
-  function show(kind, text) { msg.className = "formmsg " + kind; msg.textContent = text; }
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    btn.disabled = true;
-    var original = btn.textContent;
-    btn.textContent = "Sending...";
-    fetch(form.action, {
-      method: "POST",
-      body: new FormData(form),
-      headers: { Accept: "application/json" }
-    }).then(function (r) {
-      if (r.ok) {
-        form.reset();
-        show("ok", "Thanks, you are on the list. I will email you when the iOS version is out.");
-      } else {
-        show("bad", "That did not send. You can email me directly instead and I will add you manually.");
-      }
-    }).catch(function () {
-      show("bad", "That did not send, possibly a network issue. You can email me directly instead.");
-    }).finally(function () {
-      btn.disabled = false;
-      btn.textContent = original;
-    });
-  });
-})();
-</script>
 <script>
 (function () {
   var REPO = "https://github.com/zanejamin/bible-app-prototype";
